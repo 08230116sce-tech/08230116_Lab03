@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Life Of Dema</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== Header / Navigation ===== -->
+  <header id="header">
+    <div class="container">
+      <nav>
+        <img src="images/TheLifeOFDEMA.jpg" class="logo" alt="Dema Logo">
+        <ul>
+          <li><a href="#header">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-text">
+        <p>Web Designer | Creative Learner</p>
+        <h3>Kuzuzangpo La, <span>I'm Dema Lhamo</span><br>Welcome to my portfolio!</h3>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== About Me Section ===== -->
+  <section id="about">
+    <div class="container">
+      <div class="row">
+        <!-- Profile Image -->
+        <div class="about-col-1">
+          <img src="images/6246604782265550464.jpg" alt="Dema Lhamo">
+        </div>
+        <!-- About Me Text -->
+        <div class="about-col-2">
+          <h1 class="sub-title">About Me</h1>
+          <p>
+            Welcome to my Portfolio! My name is Dema Lhamo. I am 20 years old and the eldest of my three siblings. I am from Samdrup Jongkhar, a bustling city in the southeastern part of the country. 
+            My father's name is Sherab Zangpo, and he is currently running a small business in Mongar. My mother's name is Tshewang Peldon, who helps with my dad's work. 
+            My hobbies are reading and photographing the sky, the moon, and sunsets. I consider myself fortunate, for in the tranquil town of Samtse, I am graced by the ethereal beauty of its sunsets, which I enjoy capturing through my lens.
+          </p>
+          <p>
+            Over time, I also developed a passion for website design, as it allows me to express creativity while building something meaningful with technology. Creating this portfolio has been a way to share my journey and showcase my growing skills in ICT.
+          </p>
+          <p>
+            In closing, from my hometown of Mongar to my academic pursuits at Samtse College of Education, I've cherished every moment. The support of my parents has been my foundation. My love for photography and the serenity of sunsets have brought me solace and inspiration. 
+            As I continue my education and life's adventures, I'll remember the simple yet profound wisdom that in the end, everything can be alright — a truth I've learned from the captivating sunsets of Samtse.
+          </p>
+          <p>
+            Thank you for taking this journey with me. I look forward to the path ahead, filled with new experiences and the beauty of each day's end.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Education Section ===== -->
+  <section id="education" class="container">
+    <h1 class="sub-title">My Education</h1>
+    <div class="education-list">
+
+      <div class="education-card">
+        <img src="images/MMSS.jpg" alt="Mongar Middle Secondary School">
+        <h2>Mongar Middle Secondary School</h2>
+        <p>I started my formal education at Mongar Middle Secondary School in 2010. During these years, I completed my primary and lower secondary education. I gained a strong foundation in academics and developed skills through various co-curricular activities.</p>
+      </div>
+
+      <div class="education-card">
+        <img src="images/mhss.jpg" alt="Mongar Higher Secondary School">
+        <h2>Mongar Higher Secondary School</h2>
+        <p>I continued my higher secondary education at Mongar Higher Secondary School. These two years helped me prepare for further studies and develop discipline and time management. I successfully completed my high school education with a solid academic record.</p>
+      </div>
+
+      <div class="education-card">
+        <img src="images/sce.jpg" alt="Samtse College of Education">
+        <h2>Samtse College of Education</h2>
+        <p>I am currently pursuing a four-year B.Ed in Information and Communication Technology (ICT). This program is helping me build both teaching skills and technical knowledge. I am actively engaged in learning, projects, and practical experiences to prepare for a career in education.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Skills Section ===== -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <h3>Technical Skills</h3>
+    <ul class="tech-skills">
+      <li>HTML, CSS, JavaScript</li>
+      <li>Python, Java</li>
+      <li>Git & GitHub</li>
+    </ul>
+    <h3>Soft Skills</h3>
+    <ul class="soft-skills">
+      <li>Teamwork</li>
+      <li>Communication</li>
+      <li>Problem-solving</li>
+    </ul>
+  </section>
+
+  <!-- ===== Projects Section ===== -->
+  <section id="projects" class="container">
+    <h1 class="sub-title">My Projects</h1>
+    <div class="projects-list">
+
+      <div class="project-card">
+        <img src="images/Screenshot 2025-09-27 182535.png" alt="Portfolio Website">
+        <h2>Personal Portfolio Website</h2>
+        <p>I designed and developed this portfolio using HTML and CSS to showcase my skills and journey.</p>
+      </div>
+
+      <div class="project-card">
+        <img src="images/Screenshot 2025-09-27 162636.png" alt="Group Project">
+        <h2>Ongoing Group Project</h2>
+        <p>Currently working with classmates on a collaborative project that is still in progress.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:demalhamo408@gmail.com">demalhamo408@gmail.com</a></p>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>© <span id="year"></span> the_lifeofdema | Portfolio</p>
+  </footer>
+
+  <!-- Link JavaScript (keep script.js separate in same folder as this file) -->
+  <script src="script.js" defer></script>
+  <button id="dark-mode-btn">Toggle Dark Mode</button>
+<script>
+  
+  <!-- Dark Mode -->
+const darkBtn = document.getElementById("dark-mode-btn");
+darkBtn.addEventListener("click", function() {
+    document.body.classList.toggle("dark-mode");
+});
+</script>
+
+</body>
+</html>
