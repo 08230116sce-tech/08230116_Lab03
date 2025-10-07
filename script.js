@@ -1,58 +1,56 @@
-// ==============================
-// Welcome Message on Page Load
-// ==============================
-window.addEventListener("load", function() {
-    alert("Welcome to Dema Lhamo's Portfolio!");
-});
+// Wait until DOM is fully loaded
+document.addEventListener("DOMContentLoaded", function() {
 
-// ==============================
-// Dark Mode Toggle
-// ==============================
-const darkBtn = document.getElementById("dark-mode-btn");
-darkBtn.addEventListener("click", function() {
-    document.body.classList.toggle("dark-mode");
-});
+  // =========================
+  // 1️⃣ Dynamic Greeting
+  // =========================
+  const greetingElement = document.getElementById("greeting");
+  if (greetingElement) {
+    const now = new Date();
+    const hours = now.getHours();
+    let greeting;
+    
+    if (hours < 12) greeting = "Good Morning! I'm Dema Lhamo ☀️";
+    else if (hours < 18) greeting = "Good Afternoon! I'm Dema Lhamo 🌤️";
+    else greeting = "Good Evening! I'm Dema Lhamo 🌙";
 
-// ==============================
-// Smooth Scroll Navigation
-// ==============================
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function(e) {
-        e.preventDefault();
-        const targetSection = document.querySelector(this.getAttribute('href'));
-        if(targetSection) {
-            targetSection.scrollIntoView({
-                behavior: 'smooth'
-            });
-        }
-    });
-});
+    greetingElement.textContent = greeting;
+  }
 
-// ==============================
-// Contact Form Submission Alert
-// ==============================
-const contactForm = document.getElementById("contactForm");
-contactForm.addEventListener("submit", function(e) {
-    e.preventDefault(); // Prevent page reload
-    alert("Thank you! Your message has been sent.");
-    contactForm.reset(); // Clear form inputs
-});
+  // =========================
+  // 2️⃣ Dark/Light Mode Toggle
+  // =========================
+  const darkBtn = document.getElementById("dark-mode-btn");
+  darkBtn.addEventListener("click", function() {
+    document.body.classList.toggle("light-mode");
 
-// ==============================
-// Project Card Hover Effect
-// ==============================
-const projectCards = document.querySelectorAll(".project-card");
-projectCards.forEach(card => {
-    card.addEventListener("mouseover", function() {
-        card.style.transform = "scale(1.05)";
-        card.style.transition = "0.3s";
-    });
-    card.addEventListener("mouseout", function() {
-        card.style.transform = "scale(1)";
-    });
-});
+    // Change button text dynamically
+    if (document.body.classList.contains("light-mode")) {
+      darkBtn.textContent = "☀️ Switch to Dark Mode";
+    } else {
+      darkBtn.textContent = "🌙 Switch to Light Mode";
+    }
+  });
 
-// ==============================
-// Auto-update Footer Year
-// ==============================
-document.getElementById("year").textContent = new Date().getFullYear();
+  // =========================
+  // 3️⃣ Contact Form Submission
+  // =========================
+  const contactForm = document.getElementById("contactForm");
+  const thankYouMsg = document.getElementById("thankYouMsg");
+
+  contactForm.addEventListener("submit", function(e) {
+    e.preventDefault(); // prevent page refresh
+
+    // Show thank-you message
+    thankYouMsg.style.display = "block";
+
+    // Optional: reset form fields
+    contactForm.reset();
+
+    // Optional: hide thank-you message after 5 seconds
+    setTimeout(() => {
+      thankYouMsg.style.display = "none";
+    }, 5000);
+  });
+
+});
